@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Rahul",
+        "city": "Rajkot",
+        "services": [
+            "SEO",
+            "Web Development"
+        ]
+    },
+    {
+        "name": "Priya",
+        "city": "Surat",
+        "services": [
+            "Social Media",
+            "Graphic Design"
+        ]
+    },
+    {
+        "name": "Amit",
+        "city": "Ahmedabad",
+        "services": [
+            "SEO",
+            "Digital Marketing"
+        ]
+    },
+    {
+        "name": "Neha",
+        "city": "Vadodara",
+        "services": [
+            "Web Development",
+            "SEO"
+        ]
+    },
+    {
+        "name": "Ravi",
+        "city": "Jamnagar",
+        "services": [
+            "Graphic Design",
+            "Social Media"
+        ]
+    },
+    {
+        "name": "Jay",
+        "city": "Rajkot",
+        "services": [
+            "SEO",
+            "Social Media"
+        ]
+    }
+]
