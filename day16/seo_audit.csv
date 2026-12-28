@@ -1,0 +1,21 @@
+url,status_code,title,title_length,meta_description,description_length,h1_count,images_missing_alt,word_count,issues
+https://quotes.toscrape.com/,200,Quotes to Scrape,16,,0,1,0,282,Title too short; Missing Meta Description
+https://quotes.toscrape.com/page/2/,200,Quotes to Scrape,16,,0,1,0,613,Title too short; Missing Meta Description
+https://quotes.toscrape.com/page/3/,200,Quotes to Scrape,16,,0,1,0,338,Title too short; Missing Meta Description
+https://quotes.toscrape.com/page/4/,200,Quotes to Scrape,16,,0,1,0,248,Title too short; Missing Meta Description
+https://quotes.toscrape.com/page/5/,200,Quotes to Scrape,16,,0,1,0,269,Title too short; Missing Meta Description
+https://quotes.toscrape.com/page/6/,200,Quotes to Scrape,16,,0,1,0,291,Title too short; Missing Meta Description
+https://quotes.toscrape.com/page/7/,200,Quotes to Scrape,16,,0,1,0,409,Title too short; Missing Meta Description
+https://quotes.toscrape.com/page/8/,200,Quotes to Scrape,16,,0,1,0,314,Title too short; Missing Meta Description
+https://quotes.toscrape.com/page/9/,200,Quotes to Scrape,16,,0,1,0,386,Title too short; Missing Meta Description
+https://quotes.toscrape.com/page/10/,200,Quotes to Scrape,16,,0,1,0,269,Title too short; Missing Meta Description
+https://quotes.toscrape.com/tag/love/,200,Quotes to Scrape,16,,0,1,0,683,Title too short; Missing Meta Description
+https://quotes.toscrape.com/tag/inspirational/,200,Quotes to Scrape,16,,0,1,0,494,Title too short; Missing Meta Description
+https://quotes.toscrape.com/tag/life/,200,Quotes to Scrape,16,,0,1,0,508,Title too short; Missing Meta Description
+https://quotes.toscrape.com/tag/humor/,200,Quotes to Scrape,16,,0,1,0,294,Title too short; Missing Meta Description
+https://quotes.toscrape.com/tag/books/,200,Quotes to Scrape,16,,0,1,0,339,Title too short; Missing Meta Description
+https://quotes.toscrape.com/tag/reading/,200,Quotes to Scrape,16,,0,1,0,255,Title too short; Missing Meta Description
+https://quotes.toscrape.com/tag/friendship/,200,Quotes to Scrape,16,,0,1,0,166,Title too short; Missing Meta Description
+https://quotes.toscrape.com/tag/success/,200,Quotes to Scrape,16,,0,1,0,53,Title too short; Missing Meta Description
+https://quotes.toscrape.com/tag/education/,200,Quotes to Scrape,16,,0,1,0,47,Title too short; Missing Meta Description
+https://quotes.toscrape.com/tag/simile/,200,Quotes to Scrape,16,,0,1,0,84,Title too short; Missing Meta Description
