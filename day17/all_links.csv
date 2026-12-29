@@ -1,0 +1,23 @@
+link,status,final_url,redirect_count,issues
+https://www.digitalrankweb.com/#main-content,200,https://www.digitalrankweb.com/#main-content,0,OK
+https://www.digitalrankweb.com,200,https://www.digitalrankweb.com/,0,OK
+https://www.digitalrankweb.com/about-us,200,https://www.digitalrankweb.com/about-us,0,OK
+https://www.digitalrankweb.com/services,200,https://www.digitalrankweb.com/services,0,OK
+https://www.digitalrankweb.com/hire-developers,200,https://www.digitalrankweb.com/hire-developers,0,OK
+https://www.digitalrankweb.com/industries,200,https://www.digitalrankweb.com/industries,0,OK
+https://www.digitalrankweb.com/portfolio,200,https://www.digitalrankweb.com/portfolio,0,OK
+https://www.digitalrankweb.com/case-studies,200,https://www.digitalrankweb.com/case-studies,0,OK
+https://www.digitalrankweb.com/blog,200,https://www.digitalrankweb.com/blog,0,OK
+https://www.digitalrankweb.com/contact-us,200,https://www.digitalrankweb.com/contact-us,0,OK
+https://www.facebook.com/DigitalRankWebRajkot/,200,https://www.facebook.com/DigitalRankWebRajkot/,0,OK
+https://www.linkedin.com/company/digital-rank-web/,999,https://www.linkedin.com/company/digital-rank-web/,0,OK
+https://x.com/digitalrankweb,200,https://x.com/digitalrankweb,0,OK
+https://www.instagram.com/digitalrankweb/,200,https://www.instagram.com/digitalrankweb/,0,OK
+https://www.youtube.com/@digitalmarketingagencyrajkot,200,https://www.youtube.com/@digitalmarketingagencyrajkot,0,OK
+https://in.pinterest.com/digitalrankweb/,200,https://in.pinterest.com/digitalrankweb/,0,OK
+https://wa.me/919723493058,200,https://api.whatsapp.com/send/?phone=919723493058&text&type=phone_number&app_absent=0,1,OK
+https://www.digitalrankweb.com/privacy-policy,200,https://www.digitalrankweb.com/privacy-policy,0,OK
+https://www.digitalrankweb.com/markets,404,https://www.digitalrankweb.com/markets,0,Broken Link
+https://www.digitalrankweb.com/terms-of-service,200,https://www.digitalrankweb.com/terms-of-service,0,OK
+https://www.digitalrankweb.com/sitemap,200,https://www.digitalrankweb.com/sitemap,0,OK
+https://wa.me/919723493058?text=Hi%20Digital%20Rank%20Web!%20I%27d%20like%20to%20discuss%20a%20project.,200,https://api.whatsapp.com/send/?phone=919723493058&text=Hi+Digital+Rank+Web%21+I%27d+like+to+discuss+a+project.&type=phone_number&app_absent=0,1,OK
